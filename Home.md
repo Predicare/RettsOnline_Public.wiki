@@ -28,6 +28,3 @@ If no api-key is provided, or if the api-key is not associated with the user id,
 ### 403 Forbidden
 Server will respond with status 403 if the account the requested user belongs to doesn't have a valid license.    
    
-   
-# Response   
-Please see sample response in right column. Number in brackets[] show corresponding information in example ess -> https://raw.githubusercontent.com/Predicare/RettsOnline_Public/master/EssExampleSV.jpg  
