@@ -1,5 +1,3 @@
-# ESS   
-   
 ## Response   
 Number in brackets[] show corresponding information in example ess -> https://raw.githubusercontent.com/Predicare/RettsOnline_Public/master/EssExampleSV.jpg  
 ```
