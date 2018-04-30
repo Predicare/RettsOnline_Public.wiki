@@ -1,3 +1,28 @@
+## Request   
+Base-url: https://www.rettsonline.com/resources/api/v1/    
+Endpoint: /ess/{version}/{language_id}/{user_id}/{local_adjustments}   
+
+{version}: RETTS version,     
+{language}: RETTS language code, (1 = Swedish, 2 = Norwegian)      
+{user_id}: user id,     
+{local_adjustments}: (boolian) true = fetching RETTS local adjustments, false = fetching RETTS without local adjustments    
+  
+Json           
+```curl
+  --request GET    
+  --url https://www.rettsonline.com/resources/api/v1/ess/2018/1/1377/true    
+  --header 'Accept: application/json'   
+  --header 'apikey: 626e17a5-fe09-487e-b0b8-c1efe1c27ab6'     
+```    
+XML       
+```curl
+  --request GET    
+  --url https://www.rettsonline.com/resources/api/v1/ess/2018/1/1377/true    
+  --header 'Accept: application/xml'   
+  --header 'apikey: 626e17a5-fe09-487e-b0b8-c1efe1c27ab6'     
+```
+    
+
 ## Response   
 Number in brackets[] show corresponding information in example ess -> https://raw.githubusercontent.com/Predicare/RettsOnline_Public/master/EssExampleSV.jpg  
 ```
