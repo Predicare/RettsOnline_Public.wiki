@@ -52,7 +52,7 @@ Number in brackets[] show corresponding information in example ess -> https://ra
                         "codeType": "ICD10",
                         "code": "I48.9" // [5]
                     },
-                    "sortNumber": 1
+                    "sortNumber": 1 // this is a rule for displaying information. Items with higher number should be displayed under items with lower number. 
                 },
                 {
                     "searchPhrase": "Onormal hjärtrytm", // [4]
