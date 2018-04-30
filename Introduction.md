@@ -1,4 +1,3 @@
-# Introduction
 This is the documentation for rettsonline API.  
 
 # Overview    
