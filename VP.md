@@ -23,6 +23,7 @@ XML
     
 
 ## Response   
+https://raw.githubusercontent.com/Predicare/RettsOnline_Public/master/VPExample.jpg     
 ```
 {
     "version": "2017",
