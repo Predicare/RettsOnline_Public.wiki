@@ -23,6 +23,7 @@ XML
     
 
 ## Response   
+Number in brackets[] show corresponding information in example VP ->     
 https://raw.githubusercontent.com/Predicare/RettsOnline_Public/master/VPExample.jpg     
 ```
 {
